@@ -8,7 +8,7 @@ import WhatsAppQuoteForm from '@/components/WhatsAppQuoteForm';
 
 export const metadata: Metadata = {
   title: 'تواصل معنا | دهانات وديكورات في مكة وجدة والطائف',
-  description: 'تواصل مباشرة لطلب معاينة ميدانية وعرض سعر لخدمات الدهانات الداخلية والخارجية وديكورات الجدران في مكة المكرمة وجدة والطائف. اتصال أو واتساب على 0567407414.',
+  description: 'تواصل مباشرة لطلب معاينة ميدانية وعرض سعر لخدمات الدهانات الداخلية والخارجية وديكورات الجدران في مكة المكرمة وجدة والطائف. اتصال أو واتساب على 0568335767.',
   openGraph: {
     title: 'تواصل معنا | دهانات وديكورات في مكة وجدة والطائف',
     description: 'تواصل مباشرة لطلب معاينة ميدانية وعرض سعر لخدمات الدهانات والديكورات.',
@@ -56,7 +56,7 @@ export default function ContactPage() {
                         className="block text-base font-extrabold text-[#192020] hover:text-[#b87600]"
                         dir="ltr"
                       >
-                        0567407414
+                        0568335767
                       </a>
                     </div>
                   </div>
@@ -74,7 +74,7 @@ export default function ContactPage() {
                         className="block text-base font-bold text-[#1b6848] hover:underline"
                         dir="ltr"
                       >
-                        +966 56 740 7414
+                        +966 56 833 5767
                       </a>
                     </div>
                   </div>

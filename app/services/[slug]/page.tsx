@@ -119,7 +119,7 @@ export default async function ServiceDetailPage({ params }: Props) {
                   dir="ltr"
                 >
                   <Phone className="w-4 h-4" />
-                  <span>0567407414</span>
+                  <span>0568335767</span>
                 </a>
               </div>
             </div>
@@ -319,7 +319,7 @@ export default async function ServiceDetailPage({ params }: Props) {
                   dir="ltr"
                 >
                   <Phone className="w-4 h-4" />
-                  <span>0567407414</span>
+                  <span>0568335767</span>
                 </a>
               </div>
 

@@ -64,7 +64,7 @@ export default function FloatingContact() {
               title="اتصال هاتفي مباشر"
             >
               <Phone className="w-4 h-4 fill-current shrink-0" />
-              <span className="tracking-wide">0567407414</span>
+              <span className="tracking-wide">0568335767</span>
             </a>
 
             {/* Instant WhatsApp Button */}

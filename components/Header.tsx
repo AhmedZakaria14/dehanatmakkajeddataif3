@@ -79,7 +79,7 @@ export default function Header() {
               title="اتصال هاتفي"
             >
               <Phone className="w-3.5 h-3.5 text-[#f6af24]" />
-              <span className="font-semibold tracking-wider">0567407414</span>
+              <span className="font-semibold tracking-wider">0568335767</span>
             </a>
             <span className="text-[#323d3d] hidden xs:inline">|</span>
             <a
@@ -298,7 +298,7 @@ export default function Header() {
             dir="ltr"
           >
             <Phone className="w-4 h-4 fill-current" />
-            <span>0567407414</span>
+            <span>0568335767</span>
           </a>
           <a
             id="desktop-header-whatsapp-btn"
@@ -578,7 +578,7 @@ export default function Header() {
                 dir="ltr"
               >
                 <Phone className="w-4 h-4 fill-current" />
-                <span>اتصال مباشر: 0567407414</span>
+                <span>اتصال مباشر: 0568335767</span>
               </a>
 
               <a

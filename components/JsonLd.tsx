@@ -7,7 +7,7 @@ export function HousePainterJsonLd() {
     '@type': 'HousePainter',
     name: SITE_CONFIG.name,
     description: SITE_CONFIG.description,
-    telephone: '+966567407414',
+    telephone: '+966568335767',
     url: SITE_CONFIG.siteUrl,
     areaServed: [
       {
@@ -26,7 +26,7 @@ export function HousePainterJsonLd() {
     image: `${SITE_CONFIG.siteUrl}/assets/9cd7db19ae-custom-img-65-copyright.webp`,
     contactPoint: {
       '@type': 'ContactPoint',
-      telephone: '+966567407414',
+      telephone: '+966568335767',
       contactType: 'customer service',
       availableLanguage: ['Arabic'],
     },
@@ -59,7 +59,7 @@ export function ServiceJsonLd({
     provider: {
       '@type': 'HousePainter',
       name: SITE_CONFIG.name,
-      telephone: '+966567407414',
+      telephone: '+966568335767',
       url: SITE_CONFIG.siteUrl,
     },
     areaServed: [

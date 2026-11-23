@@ -42,11 +42,11 @@ export default function Footer() {
               </div>
               <div className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-[#f6af24] shrink-0" />
-                <span>الاتصال المباشر: <a href={SITE_CONFIG.phoneTel} className="text-white hover:text-[#f6af24] font-bold" dir="ltr">0567407414</a></span>
+                <span>الاتصال المباشر: <a href={SITE_CONFIG.phoneTel} className="text-white hover:text-[#f6af24] font-bold" dir="ltr">0568335767</a></span>
               </div>
               <div className="flex items-center gap-2">
                 <MessageCircle className="w-4 h-4 text-[#4ade80] shrink-0" />
-                <span>الواتساب: <a href={SITE_CONFIG.whatsappBase} target="_blank" rel="noopener noreferrer" className="text-white hover:text-[#4ade80]">0567407414</a></span>
+                <span>الواتساب: <a href={SITE_CONFIG.whatsappBase} target="_blank" rel="noopener noreferrer" className="text-white hover:text-[#4ade80]">0568335767</a></span>
               </div>
             </div>
           </div>
@@ -138,7 +138,7 @@ export default function Footer() {
                 dir="ltr"
               >
                 <Phone className="w-4 h-4" />
-                <span>0567407414</span>
+                <span>0568335767</span>
               </a>
             </div>
 

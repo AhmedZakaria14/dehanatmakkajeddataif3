@@ -43,7 +43,7 @@ export default function NotFound() {
           <p>لطلب معاينة أو استفسار فوري عبر الهاتف أو الواتساب:</p>
           <div className="flex justify-center items-center gap-4 text-sm font-bold">
             <a href={SITE_CONFIG.phoneTel} className="text-[#192020] hover:text-[#b87600]" dir="ltr">
-              0567407414
+              0568335767
             </a>
             <span>•</span>
             <a href={SITE_CONFIG.whatsappBase} target="_blank" rel="noopener noreferrer" className="text-[#1b6848] hover:underline">

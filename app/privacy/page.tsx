@@ -89,7 +89,7 @@ export default function PrivacyPage() {
               <div className="pt-2 text-xs sm:text-sm text-[#616e6e]">
                 لأي استفسار بخصوص سياسة الخصوصية، يسعدنا تواصلكم المباشر على الرقم:{' '}
                 <a href={SITE_CONFIG.phoneTel} className="font-bold text-[#192020] hover:text-[#b87600]" dir="ltr">
-                  0567407414
+                  0568335767
                 </a>
               </div>
             </section>

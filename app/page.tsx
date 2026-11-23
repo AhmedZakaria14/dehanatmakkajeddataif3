@@ -94,7 +94,7 @@ export default function HomePage() {
                   dir="ltr"
                 >
                   <Phone className="w-5 h-5 fill-current" />
-                  <span>0567407414</span>
+                  <span>0568335767</span>
                 </a>
               </div>
 
@@ -507,7 +507,7 @@ export default function HomePage() {
                   dir="ltr"
                 >
                   <Phone className="w-4 h-4 text-[#f6af24]" />
-                  <span>0567407414</span>
+                  <span>0568335767</span>
                 </a>
               </div>
             </div>
@@ -644,7 +644,7 @@ export default function HomePage() {
               dir="ltr"
             >
               <Phone className="w-5 h-5" />
-              <span>0567407414</span>
+              <span>0568335767</span>
             </a>
           </div>
         </div>
