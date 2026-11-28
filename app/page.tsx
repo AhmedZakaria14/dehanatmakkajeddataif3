@@ -1,4 +1,5 @@
 import React from 'react';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
 import {
@@ -31,6 +32,10 @@ import { HousePainterJsonLd, FAQPageJsonLd } from '@/components/JsonLd';
 import FadeInSection from '@/components/FadeInSection';
 import ShowcaseSlideshow from '@/components/ShowcaseSlideshow';
 import FaqAccordion from '@/components/FaqAccordion';
+
+export const metadata: Metadata = {
+  alternates: { canonical: '/' },
+};
 
 export default function HomePage() {
   const homeFaqs = GENERAL_FAQS.slice(0, 5);

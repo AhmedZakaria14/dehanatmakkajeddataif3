@@ -9,6 +9,7 @@ import WhatsAppQuoteForm from '@/components/WhatsAppQuoteForm';
 import FadeInSection from '@/components/FadeInSection';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/areas' },
   title: 'مناطق خدمة الدهانات والديكورات | مكة المكرمة • جدة • الطائف',
   description: 'نغطي خدمات الدهانات الداخلية والخارجية وديكورات الجدران في مكة المكرمة وجدة والطائف وفق المواصفات الملائمة لبيئة ومناخ كل مدينة.',
   openGraph: {

@@ -41,10 +41,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const service = getServiceBySlug(slug);
   if (!service) return {};
 
+  const canonicalPath = `/services/${service.slug}`;
+
   return {
+    alternates: { canonical: canonicalPath },
     title: service.metaTitle,
     description: service.metaDescription,
     openGraph: {
+      url: canonicalPath,
       title: service.metaTitle,
       description: service.metaDescription,
       images: [service.image],

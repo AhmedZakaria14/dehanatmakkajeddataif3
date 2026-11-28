@@ -94,7 +94,7 @@ export const SITE_CONFIG = {
   phoneDisplay: '0568335767',
   phoneTel: 'tel:+966568335767',
   whatsappBase: 'https://wa.me/966568335767',
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || 'https://www.dehanatmakkah.com',
+  siteUrl: 'https://dehanatmakkah.com',
   description: 'تنفيذ أعمال الدهانات الداخلية والخارجية والواجهات وديكورات الجدران وورق الحائط وبديل الخشب والرخام في مكة المكرمة وجدة والطائف بجودة واحترافية وتجهيز متكامل للأسطح.',
 };
 

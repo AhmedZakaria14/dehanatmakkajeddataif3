@@ -43,10 +43,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const city = getCityBySlug(slug);
   if (!city) return {};
 
+  const canonicalPath = `/areas/${city.slug}`;
+
   return {
+    alternates: { canonical: canonicalPath },
     title: city.metaTitle,
     description: city.metaDescription,
     openGraph: {
+      url: canonicalPath,
       title: city.metaTitle,
       description: city.metaDescription,
     },

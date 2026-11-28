@@ -9,6 +9,7 @@ import WhatsAppQuoteForm from '@/components/WhatsAppQuoteForm';
 import FadeInSection from '@/components/FadeInSection';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/services' },
   title: 'خدمات الدهانات والديكورات في مكة وجدة والطائف | الدليل الشامل',
   description: 'دليل كامل لخدمات الدهانات الداخلية والخارجية والواجهات، دهانات الفلل والشقق، تجهيز الجدران والمعجون، ورق الجدران، وبديل الخشب والرخام في مكة وجدة والطائف.',
   openGraph: {

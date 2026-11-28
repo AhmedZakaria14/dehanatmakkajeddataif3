@@ -7,6 +7,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import { SITE_CONFIG, CITIES, generateWhatsAppUrl } from '@/lib/site-data';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/about' },
   title: 'من نحن | دهانات وديكورات في مكة وجدة والطائف',
   description: 'تعرف على خدماتنا المتخصصة في تنفيذ الدهانات الداخلية والخارجية وديكورات الجدران في مكة وجدة والطائف، وأسلوب عملنا القائم على دقة التأسيس والتشطيب.',
   openGraph: {

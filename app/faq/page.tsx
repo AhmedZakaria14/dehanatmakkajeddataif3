@@ -9,6 +9,7 @@ import { FAQPageJsonLd } from '@/components/JsonLd';
 import FaqAccordion from '@/components/FaqAccordion';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/faq' },
   title: 'الأسئلة الشائعة حول خدمات الدهانات والديكورات | مكة وجدة والطائف',
   description: 'إجابات شاملة وصريحة عن أكثر الأسئلة شيوعًا حول المعاينة الميدانية، تسعير الدهانات، أنواع الخامات، التعامل مع الجدران والرطوبة، ومواعيد التسليم.',
   openGraph: {

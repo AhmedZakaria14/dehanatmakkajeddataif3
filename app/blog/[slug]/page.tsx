@@ -40,10 +40,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = getBlogPostBySlug(slug);
   if (!post) return {};
 
+  const canonicalPath = `/blog/${post.slug}`;
+
   return {
+    alternates: { canonical: canonicalPath },
     title: post.metaTitle,
     description: post.metaDescription,
     openGraph: {
+      url: canonicalPath,
       title: post.metaTitle,
       description: post.metaDescription,
       images: [post.image],

@@ -7,6 +7,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import { INSPIRATION_ITEMS, SERVICES, SITE_CONFIG, generateWhatsAppUrl } from '@/lib/site-data';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/inspiration' },
   title: 'أفكار الدهانات وتنسيق الديكورات | نماذج ملهمة للمجالس والغرف والواجهات',
   description: 'دليل استرشادي لتنسيق ألوان الدهانات الداخلية والخارجية ودمج بديل الخشب والرخام وورق الجدران مع الإضاءة لمنازل وفلل مكة وجدة والطائف.',
   openGraph: {

@@ -7,6 +7,7 @@ import { SITE_CONFIG, CITIES, generateWhatsAppUrl } from '@/lib/site-data';
 import WhatsAppQuoteForm from '@/components/WhatsAppQuoteForm';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/contact' },
   title: 'تواصل معنا | دهانات وديكورات في مكة وجدة والطائف',
   description: 'تواصل مباشرة لطلب معاينة ميدانية وعرض سعر لخدمات الدهانات الداخلية والخارجية وديكورات الجدران في مكة المكرمة وجدة والطائف. اتصال أو واتساب على 0568335767.',
   openGraph: {

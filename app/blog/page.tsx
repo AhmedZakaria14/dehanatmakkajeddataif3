@@ -7,6 +7,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import { BLOG_POSTS, generateWhatsAppUrl } from '@/lib/site-data';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog' },
   title: 'المدونة ودليل الدهانات والديكور | مقالات إرشادية للمنازل والفلل',
   description: 'دليل مقالات عملي يساعدك في اختيار درجات اللمعة، وتجهيز الجدران، واختيار دهانات الواجهات المناسبة لمناخ مكة وجدة والطائف، وبدائل الخشب والرخام.',
   openGraph: {

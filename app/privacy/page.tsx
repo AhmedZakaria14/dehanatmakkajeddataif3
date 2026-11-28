@@ -6,6 +6,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import { SITE_CONFIG } from '@/lib/site-data';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/privacy' },
   title: 'سياسة الخصوصية | دهانات وديكورات في مكة وجدة والطائف',
   description: 'سياسة الخصوصية وسرية البيانات لخدمات دهانات وديكورات في مكة المكرمة وجدة والطائف.',
   openGraph: {
