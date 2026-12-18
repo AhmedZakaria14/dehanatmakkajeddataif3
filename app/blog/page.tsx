@@ -110,6 +110,14 @@ export default function BlogPage() {
             </a>
           </div>
         </div>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+          '@context': 'https://schema.org', '@type': 'CollectionPage',
+          url: 'https://dehanatmakkah.com/blog', inLanguage: 'ar',
+          mainEntity: { '@type': 'ItemList', itemListElement: BLOG_POSTS.map((entry, index) => ({
+            '@type': 'ListItem', position: index + 1, name: entry.title,
+            url: 'https://dehanatmakkah.com/blog/' + entry.slug
+          })) }
+        }).replace(/</g, '\\u003c') }} />
       </section>
     </>
   );
